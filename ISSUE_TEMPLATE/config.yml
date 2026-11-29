@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://nextcloud.software-by-design.de/
+    about: App pages, manuals and FAQ
+  - name: Security reports
+    url: mailto:info@software-by-design.de
+    about: Please do not file public issues for vulnerabilities — see SECURITY.md
